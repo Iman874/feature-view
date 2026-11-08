@@ -4,6 +4,7 @@
 # Sampah editor dan sistem operasi.
 .vscode/
 .idea/
+.opencode/
 *.swp
 *.swo
 *~
